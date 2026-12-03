@@ -2,7 +2,7 @@
 
 Based on upstream Zenoh-C 1.10.2 (`363554eef1a52b1c59a37fc2c8aa87ec1aa8e52e`).
 All 32 core workspace packages resolve to public core revision
-`657f5e620db9ded43f5965ede08ffd1a04e7957b` in `botsandus/zenoh`.
+`ae082f9bc6807305b733498b4f8dbf4fe71cff74` in `botsandus/zenoh`.
 The root manifest, CMake template and opaque-type generator use the same pin.
 Keep these in sync: opaque-type layouts are part of the C ABI.
 
